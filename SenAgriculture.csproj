@@ -200,7 +200,32 @@
     <Compile Include="Views\frmStock.Designer.cs">
       <DependentUpon>frmStock.cs</DependentUpon>
     </Compile>
+    <Compile Include="Views\Personnes\frmAgriculteur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Personnes\frmAgriculteur.Designer.cs">
+      <DependentUpon>frmAgriculteur.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Personnes\frmFacilitateur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Personnes\frmFacilitateur.Designer.cs">
+      <DependentUpon>frmFacilitateur.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Personnes\frmCultivateur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Personnes\frmCultivateur.Designer.cs">
+      <DependentUpon>frmCultivateur.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Dashboard\frmDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Dashboard\frmDashboard.Designer.cs">
+      <DependentUpon>frmDashboard.cs</DependentUpon>
+    </Compile>
     <Compile Include="Views\StyleHelper.cs" />
+
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -210,6 +235,7 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <None Include="gitignore" />
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
